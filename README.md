@@ -5,7 +5,8 @@
 This project focuses on analysing sales data from Grace Supermarket to evaluate business performance and identify patterns across different branches, product categories, customer types and payment methods.
 
 The analysis uses data visualization to transform supermarket sales records into meaningful insights that can support informed business decisions and improve overall sales performance.
-
+## Dashboard Preview
+![My Dashboard](Grace_supermarket_analysis_dashboard.png)
 ## Project Objectives
 
 The key objectives of this project are to:
